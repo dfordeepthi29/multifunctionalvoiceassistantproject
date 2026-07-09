@@ -13,5 +13,7 @@ def get_weather(city):
 
         return f"The temperature in {city} is {temp} degrees Celsius with {description}"
 
+
+
     except:
         return "Sorry, I could not get weather information"
